@@ -8,8 +8,8 @@
 
 一个人的纸上书房，一座持续生长的知识库。以 23 类为纲、1011 本为目——从投资理财到人工智能，从历史人文到思维认知等书籍。博观以广其识，约取以精其用；待积之日久，自当厚积而薄发。
 
-[![Star](https://img.shields.io/github/stars/yaoxingle/open-eBooks?style=for-the-badge&logo=star&color=FBBF24)](https://github.com/yaoxingle/open-eBooks/stargazers)
-[![Fork](https://img.shields.io/github/forks/yaoxingle/open-eBooks?style=for-the-badge&logo=git-fork&color=3B82F6)](https://github.com/yaoxingle/open-eBooks/forks)
+[![Fork](https://img.shields.io/github/forks/yaoxingle/open-eBooks?style=social)](https://github.com/yaoxingle/open-eBooks/forks)
+[![Star](https://img.shields.io/github/stars/yaoxingle/open-eBooks?style=social)](https://github.com/yaoxingle/open-eBooks/stargazers)
 
 [![Books](https://img.shields.io/badge/书籍-1011_本-8B5CF6?style=for-the-badge&logo=bookstack)](.)
 [![Categories](https://img.shields.io/badge/分类-23类-3B82F6?style=for-the-badge&logo=readthedocs)](.)
