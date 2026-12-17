@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yaoxingle.github.io/open-eBooks/sitemap.xml
