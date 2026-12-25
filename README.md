@@ -8,9 +8,6 @@
 
 一个人的纸上书房，一座持续生长的知识库。以 23 类为纲、1193 本为目——从投资理财到人工智能，从历史人文到思维认知等书籍。博观以广其识，约取以精其用；待积之日久，自当厚积而薄发。
 
-[![Fork](https://img.shields.io/github/forks/yaoxingle/open-eBooks?style=social)](https://github.com/yaoxingle/open-eBooks/forks)
-[![Star](https://img.shields.io/github/stars/yaoxingle/open-eBooks?style=social)](https://github.com/yaoxingle/open-eBooks/stargazers)
-
 [![Books](https://img.shields.io/badge/书籍-1193_本-8B5CF6?style=for-the-badge&logo=bookstack)](.)
 [![Categories](https://img.shields.io/badge/分类-23类-3B82F6?style=for-the-badge&logo=readthedocs)](.)
 [![Size](https://img.shields.io/badge/容量-17.44GB-10B981?style=for-the-badge&logo=hdd)](.)
@@ -47,7 +44,7 @@
 </td>
 <td align='center' width='25%' bgcolor='#10B981' style='background-color:#10B981;color:#ffffff;border-radius:12px;'>
 <div style='font-size:26px;line-height:1.3;'>💾</div>
-<div style='font-size:13px;opacity:0.85;margin-top:2px;'>总容量</div>
+<div style='font-size:13px;opacity:0.85;margin-top:2px;'>文件容量</div>
 <div style='font-size:24px;font-weight:800;margin-top:4px;'>17.44 GB</div>
 </td>
 <td align='center' width='25%' bgcolor='#F59E0B' style='background-color:#F59E0B;color:#ffffff;border-radius:12px;'>
@@ -1519,7 +1516,7 @@
 ```
 书籍总数    ████████████████████ 1193 本
 分类总数    ████████████████████ 23 类
-总容量      ████████████████████ 17.44 GB
+文件容量    ████████████████████ 17.44 GB
 PDF 占比    ████████████████████ 93.6%
 格式分布    PDF 1117 · EPUB 70 · MOBI 3 · AZW3 3
 
